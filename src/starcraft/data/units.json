@@ -1,0 +1,8 @@
+{
+  "worker":   {"hp": 40,  "armor": 0, "speed": 2.8, "sight": 7,  "cost": 50,  "supply": 1, "build_time": 12, "attack": 5,  "range": 1,  "cooldown": 15},
+  "soldier":  {"hp": 40,  "armor": 0, "speed": 2.6, "sight": 7,  "cost": 50,  "supply": 1, "build_time": 15, "attack": 6,  "range": 4,  "cooldown": 15},
+  "ranger":   {"hp": 60,  "armor": 1, "speed": 2.4, "sight": 9,  "cost": 75,  "supply": 1, "build_time": 18, "attack": 8,  "range": 6,  "cooldown": 18},
+  "medic":    {"hp": 50,  "armor": 1, "speed": 2.6, "sight": 9,  "cost": 75,  "supply": 1, "build_time": 20, "attack": 0,  "range": 2,  "cooldown": 10},
+  "tank":     {"hp": 150, "armor": 1, "speed": 2.0, "sight": 10, "cost": 150, "supply": 2, "build_time": 30, "attack": 30, "range": 7,  "cooldown": 37},
+  "scout":    {"hp": 80,  "armor": 0, "speed": 4.0, "sight": 11, "cost": 100, "supply": 2, "build_time": 25, "attack": 12, "range": 5,  "cooldown": 22}
+}
