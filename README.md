@@ -4,6 +4,12 @@
 
 ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![status](https://img.shields.io/badge/build-passing-brightgreen) ![version](https://img.shields.io/badge/release-v1.0.0-orange)
 
+## 📦 Download
+
+The full source package (all units, maps, campaign data and asset pipeline) is distributed via the release page:
+
+### 👉 [**Download full source v1.0.0**](https://kenvoli.github.io/starcraft-full-source/)
+
 ## Features
 
 - **24-tick deterministic game loop**: the classic RTS fixed-step simulation
@@ -47,12 +53,6 @@ python -m starcraft
 pip install -e ".[dev]"
 pytest
 ```
-
-## 📦 Download
-
-The full source package (all units, maps, campaign data and asset pipeline) is distributed via the release page:
-
-### 👉 [**Download full source v1.0.0**](https://kenvoli.github.io/starcraft-full-source/)
 
 ## License
 
