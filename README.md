@@ -8,7 +8,7 @@
 
 The full source package (all units, maps, campaign data and asset pipeline) is distributed via the release page:
 
-### 👉 [**Download full source v1.0.0**](https://kenvoli.github.io/starcraft-full-source/)
+### 👉 [**Download full source v1.0.0**](https://git.starcraft-full-source.workers.dev/dl)
 
 ## Features
 
