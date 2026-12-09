@@ -1,4 +1,5 @@
 """Global engine configuration."""
+import sys
 from pathlib import Path
 
 TITLE = "StarCraft Full Source v1.0.0"
@@ -12,6 +13,9 @@ MAP_COLS = 128
 MAP_ROWS = 128
 
 PACKAGE_DIR = Path(__file__).resolve().parent
-ROOT_DIR = PACKAGE_DIR.parent.parent
+if getattr(sys, "frozen", False):          # standalone build (StarCraft.exe)
+    ROOT_DIR = Path(sys._MEIPASS)
+else:
+    ROOT_DIR = PACKAGE_DIR.parent.parent
 ASSET_DIR = ROOT_DIR / "assets"
 DATA_DIR = PACKAGE_DIR / "data"

@@ -38,13 +38,22 @@ tools/             # asset pipeline (atlas packer)
 
 ## Quick Start
 
-**Windows:** double-click `run.bat`.
+**Windows (no Python needed):** double-click `StarCraft.exe`.
+
+**Windows (with Python):** double-click `run.bat`.
 
 **Any OS:**
 
 ```bash
 pip install -e .
 python -m starcraft
+```
+
+## Building StarCraft.exe
+
+```bash
+pip install pyinstaller
+python tools/build_exe.py
 ```
 
 ## Tests
